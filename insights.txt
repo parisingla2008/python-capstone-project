@@ -1,0 +1,23 @@
+STUDENT PERFORMANCE ANALYSIS REPORT
+========================================
+
+Total Records: 6607
+Average Exam Score: 67.24
+Average Attendance: 79.98%
+Average Study Hours: 19.98
+
+Records Flagged for Academic Support: 2396
+
+Grade Distribution:
+Grade
+A      22
+B      26
+C    1577
+D    4914
+E      68
+
+Average Score by Motivation Level:
+Motivation_Level
+High      67.70
+Low       66.75
+Medium    67.33
